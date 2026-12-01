@@ -182,6 +182,18 @@
             bindings = <&tog FN_NUM>;
             layers = <DEFAULT FN_NUM>;
         };
+        combo_toggle_system_layer {
+            timeout-ms = <50>;
+            key-positions = <30 31>;
+            bindings = <&tog SYS>;
+            layers = <DEFAULT SYS>;
+        };
+        combo_toggle_nav_layer {
+            timeout-ms = <50>;
+            key-positions = <32 33>;
+            bindings = <&tog NAV>;
+            layers = <DEFAULT NAV>;
+        };
     };
 
     keymap {
